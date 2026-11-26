@@ -1,0 +1,2 @@
+# 所有文本文件统一 LF（HACS/HA 以 Linux 为准）
+* text=auto eol=lf
