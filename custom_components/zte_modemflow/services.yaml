@@ -1,0 +1,4 @@
+reboot:
+  name: Reboot Modem
+  description: Send reboot command to the ZTE modem via Telnet.
+  fields: {}

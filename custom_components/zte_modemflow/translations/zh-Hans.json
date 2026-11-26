@@ -1,0 +1,29 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ZTE ModemFlow",
+        "description": "通过 Telnet 连接你的中兴 ZX279133 光猫。",
+        "data": {
+          "host": "光猫 IP 地址",
+          "port": "Telnet 端口",
+          "username": "Telnet 用户名",
+          "password": "Telnet 密码",
+          "scan_interval": "更新间隔（秒）"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "无法连接光猫，请检查凭据并确保 Telnet 已开启。"
+    },
+    "abort": {
+      "already_configured": "该光猫已配置。"
+    }
+  },
+  "services": {
+    "reboot": {
+      "name": "重启光猫",
+      "description": "通过 Telnet 向光猫发送重启指令。"
+    }
+  }
+}

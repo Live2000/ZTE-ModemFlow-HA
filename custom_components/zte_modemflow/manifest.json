@@ -1,0 +1,13 @@
+{
+  "domain": "zte_modemflow",
+  "name": "ZTE ModemFlow",
+  "version": "1.1.1",
+  "config_flow": true,
+  "documentation": "https://github.com/Live2000/ZTE-ModemFlow-HA",
+  "issue_tracker": "https://github.com/Live2000/ZTE-ModemFlow-HA/issues",
+  "requirements": [],
+  "dependencies": [],
+  "codeowners": ["@Live2000"],
+  "iot_class": "local_polling",
+  "integration_type": "device"
+}
