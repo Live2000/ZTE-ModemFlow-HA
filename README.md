@@ -2,7 +2,7 @@
 
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz/docs/faq/custom_repositories/)
 [![Home Assistant](https://img.shields.io/badge/Home%20Assistant-2024.1%2B-41BDF5.svg)](https://www.home-assistant.io/)
-[![Version](https://img.shields.io/badge/version-1.1.1-brightgreen.svg)](https://github.com/Live2000/ZTE-ModemFlow-HA/releases)
+[![Version](https://img.shields.io/badge/version-1.1.2-brightgreen.svg)](https://github.com/Live2000/ZTE-ModemFlow-HA/releases)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Home Assistant 自定义集成：通过 **Telnet** 采集中兴 **ZX279133 系列光猫**的运行状态，无需 MQTT、无需云端、无需改固件。

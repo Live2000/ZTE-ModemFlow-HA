@@ -1,2 +1,6 @@
 # 所有文本文件统一 LF（HACS/HA 以 Linux 为准）
 * text=auto eol=lf
+# 二进制资源不做行尾转换
+*.png binary
+*.jpg binary
+*.ico binary
